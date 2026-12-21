@@ -373,6 +373,12 @@
     "me5_2.png",
     "me5_3.png"
   ],
+  "me55": [
+    "me55_0.png"
+  ],
+  "me6": [
+    "me6_0.png"
+  ],
   "neo1": [
     "neo1_0.jpg",
     "neo1_1.jpg",
@@ -618,6 +624,9 @@
     "sv9_2.png",
     "sv9_3.png"
   ],
+  "sve": [
+    "sve_0.png"
+  ],
   "swsh1": [
     "swsh1_0.jpg",
     "swsh1_1.jpg",
@@ -788,8 +797,5 @@
   ],
   "zsv10pt5": [
     "zsv10pt5_0.png"
-  ],
-  "me6": [
-    "me6_0.png"
   ]
 }
